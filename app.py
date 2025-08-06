@@ -4,9 +4,9 @@ import time
 from textblob import TextBlob
 
 # 🔐 CONFIG
-NEWS_API_KEY = "7cef16abbd3f4d5ea1d562117a7ff9f6"
-BOT_TOKEN = "8327184356:AAFGyU3lQdCm7NbdNEDzkRrwmc6NXw6bb54"
-CHAT_ID = "8194487348"
+NEWS_API_KEY = "your_newsapi_key"
+BOT_TOKEN = "your_telegram_bot_token"
+CHAT_ID = "your_telegram_chat_id"
 
 # 📈 Breakout Detection
 def compute_rsi(series, period=14):
@@ -92,4 +92,5 @@ def get_latest_nifty_data():
 while True:
     df = get_latest_nifty_data()
     handle_breakout_alert(df)
+
     time.sleep(60)  # Check every minute
